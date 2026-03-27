@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="NS Test extension icon">
+  <rect width="128" height="128" rx="16" fill="#ff8700"/>
+  <rect x="10" y="10" width="108" height="108" rx="12" fill="#1d2d44"/>
+  <text x="64" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">NS</text>
+</svg>

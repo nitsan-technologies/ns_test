@@ -1,0 +1,35 @@
+{
+    "name": "nitsan/ns-test",
+    "description": "Minimal TYPO3 v13 boilerplate extension for workshop and TER upload demos.",
+    "type": "typo3-cms-extension",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "TYPO3",
+        "extension",
+        "boilerplate"
+    ],
+    "authors": [
+        {
+            "name": "Himanshu NITSAN",
+            "email": "himanshu.ramavat@mail.nitsan.ai",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "typo3/cms-core": "^13.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nitsan\\NsTest\\": "Classes/"
+        }
+    },
+    "replace": {
+        "typo3-ter/ns_test": "self.version"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "ns_test"
+        }
+    }
+}

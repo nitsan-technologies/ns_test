@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.0">
+    <file source-language="en" datatype="plaintext" original="messages" date="2026-03-27T00:00:00Z" product-name="ns_test">
+        <header/>
+        <body>
+            <trans-unit id="extension.title">
+                <source>NS Test</source>
+            </trans-unit>
+            <trans-unit id="extension.description">
+                <source>Minimal TYPO3 v13 boilerplate extension for workshop demos and TER publishing.</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
